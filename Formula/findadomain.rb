@@ -5,21 +5,21 @@
 class Findadomain < Formula
   desc "Command-line domain availability checker"
   homepage "https://findadomain.dev"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/findadomain/cli/releases/download/v0.1.0/findadomain_0.1.0_darwin_amd64.tar.gz"
-      sha256 "ffbafb54d26186d3274894152ba0b09336aec790bccfca8de76c5c826b5bc4f4"
+      url "https://github.com/findadomain/cli/releases/download/v0.2.0/findadomain_0.2.0_darwin_amd64.tar.gz"
+      sha256 "b61067b762a21f5eb26f1324eaa45de75754bbd1a8a2ccd157ce9cccc430d6e6"
 
       define_method(:install) do
         bin.install "findadomain"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/findadomain/cli/releases/download/v0.1.0/findadomain_0.1.0_darwin_arm64.tar.gz"
-      sha256 "48eca16b9ccaafbb502d4a076063abff6f71e93aee1d0468d4f88027f15e3372"
+      url "https://github.com/findadomain/cli/releases/download/v0.2.0/findadomain_0.2.0_darwin_arm64.tar.gz"
+      sha256 "6a89c0439dd691f9bbaf0e6f0b07e35882e09049234aedaaf8859e57230260b8"
 
       define_method(:install) do
         bin.install "findadomain"
@@ -29,15 +29,15 @@ class Findadomain < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/findadomain/cli/releases/download/v0.1.0/findadomain_0.1.0_linux_amd64.tar.gz"
-      sha256 "365d79d55e57e3429b2d48a66ab2e9f8be05bf6981670365c9745b3f04fc2a6e"
+      url "https://github.com/findadomain/cli/releases/download/v0.2.0/findadomain_0.2.0_linux_amd64.tar.gz"
+      sha256 "289506241706771876224e0b94ccba40dea96d1a7d65ebfe02882aee9eb0d6d0"
       define_method(:install) do
         bin.install "findadomain"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/findadomain/cli/releases/download/v0.1.0/findadomain_0.1.0_linux_arm64.tar.gz"
-      sha256 "d5099906f1d0255b203dfa6e75c91ff44338c303551dbfe53b8c003df7cf73f5"
+      url "https://github.com/findadomain/cli/releases/download/v0.2.0/findadomain_0.2.0_linux_arm64.tar.gz"
+      sha256 "9d70e9d3fddba895176c6f073549b12aad593865f12e0413cecb63f350728830"
       define_method(:install) do
         bin.install "findadomain"
       end
